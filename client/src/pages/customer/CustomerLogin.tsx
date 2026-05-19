@@ -51,7 +51,7 @@ export default function CustomerLogin() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center px-6 py-12 bg-brand-bg text-brand-text">
+    <div className="min-h-screen flex flex-col items-center justify-center px-6 py-12 bg-brand-bg text-brand-text md:bg-[#F3E9DC]">
       
       {/* Top Header */}
       <div className="flex flex-col items-center mb-8">
@@ -70,7 +70,7 @@ export default function CustomerLogin() {
       </div>
 
       {/* Card */}
-      <div className="w-full max-w-[440px] bg-[#FCF0E1] rounded-[24px] p-9 mb-12 shadow-[0_4px_20px_rgb(0,0,0,0.02)] border border-[#F3E2CF]">
+      <div className="w-full max-w-[440px] bg-[#FCF0E1] rounded-[24px] p-9 mb-12 shadow-[0_4px_32px_rgb(0,0,0,0.08)] border border-[#F3E2CF]">
         <form onSubmit={handleSubmit} className="space-y-6">
           
           <div>

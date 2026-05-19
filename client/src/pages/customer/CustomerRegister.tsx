@@ -63,7 +63,7 @@ export default function CustomerRegister() {
   };
 
   return (
-    <div className="min-h-screen flex justify-center px-6 py-12 bg-brand-bg text-brand-text">
+    <div className="min-h-screen flex justify-center px-6 py-12 bg-brand-bg text-brand-text md:bg-[#F3E9DC]">
       <div className="w-full max-w-[420px] flex flex-col pt-8">
         
         {/* Logo */}

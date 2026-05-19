@@ -8,7 +8,7 @@ interface CustomerHeaderProps {
 
 export default function CustomerHeader({ title = "Dasnae Caffe", onFilterClick, onSearchClick }: CustomerHeaderProps) {
   return (
-    <header className="flex justify-between items-center px-6 py-5 sticky top-0 bg-[#FAF4EB]/90 backdrop-blur-md z-10">
+    <header className="flex justify-between items-center px-6 md:px-10 py-5 sticky top-0 bg-[#FAF4EB]/90 backdrop-blur-md z-10">
       
       {/* Search Icon */}
       <button 
@@ -18,10 +18,12 @@ export default function CustomerHeader({ title = "Dasnae Caffe", onFilterClick, 
         <Search size={22} strokeWidth={1.5} />
       </button>
 
-      {/* Title */}
-      <h1 className="font-serif text-[20px] text-[#5C4532] tracking-wide flex-1 text-center">
+      {/* Title — hidden on desktop since sidebar already shows the brand */}
+      <h1 className="font-serif text-[20px] text-[#5C4532] tracking-wide flex-1 text-center md:hidden">
         {title}
       </h1>
+      {/* Desktop spacer to keep icons properly positioned */}
+      <div className="hidden md:block flex-1" />
 
       {/* Filter Icon */}
       <button 

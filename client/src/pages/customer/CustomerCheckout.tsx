@@ -46,7 +46,7 @@ export default function CustomerCheckout() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-10 font-sans">
+    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-10 md:ml-60 font-sans">
       
       {/* Header */}
       <header className="flex items-center px-6 py-6 sticky top-0 bg-[#FAF4EB]/90 backdrop-blur-md z-10">
@@ -58,7 +58,7 @@ export default function CustomerCheckout() {
         </h1>
       </header>
 
-      <main className="px-6 max-w-md mx-auto space-y-10">
+      <main className="px-6 md:px-10 max-w-md md:max-w-2xl mx-auto space-y-10">
         
         {/* Fulfillment */}
         <section>

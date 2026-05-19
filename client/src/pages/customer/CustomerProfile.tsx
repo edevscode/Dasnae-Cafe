@@ -36,9 +36,9 @@ export default function CustomerProfile() {
   if (!user) return null; // or a loading spinner
 
   return (
-    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-28 font-sans">
+    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-28 md:pb-10 md:ml-60 font-sans">
       
-      <main className="px-6 max-w-md mx-auto space-y-8 pt-6">
+      <main className="px-6 md:px-10 max-w-md md:max-w-2xl mx-auto space-y-8 pt-6">
         
         {/* Hero Section */}
         <section className="text-center pt-2 pb-4">

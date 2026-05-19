@@ -97,7 +97,7 @@ export default function CustomerMenu() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-28 relative font-sans">
+    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-28 md:pb-10 md:ml-60 relative font-sans">
       
       {/* Top Navigation */}
       <CustomerHeader 
@@ -109,7 +109,7 @@ export default function CustomerMenu() {
       />
 
       {/* Main Content */}
-      <main className="px-6 max-w-md mx-auto">
+      <main className="px-6 md:px-10 max-w-md md:max-w-5xl mx-auto">
         
         {/* Search Bar */}
         {isSearchOpen && (
@@ -136,7 +136,7 @@ export default function CustomerMenu() {
         </div>
 
         {/* Products Grid */}
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
           {visibleProducts.map((item) => (
             <div key={item.id} className="group cursor-pointer flex flex-col bg-white rounded-2xl overflow-hidden border border-[#E8DCCB] shadow-sm pb-3">
               
@@ -205,7 +205,7 @@ export default function CustomerMenu() {
           {/* Invisible backdrop to close on click outside */}
           <div className="fixed inset-0 z-40" onClick={() => setIsFilterOpen(false)}></div>
           
-          <div className="absolute top-[72px] right-6 z-50 w-48 bg-white rounded-2xl shadow-xl border border-[#E8DCCB] animate-in fade-in zoom-in-95 duration-200 overflow-hidden">
+          <div className="absolute top-[72px] right-6 md:right-10 z-50 w-48 bg-white rounded-2xl shadow-xl border border-[#E8DCCB] animate-in fade-in zoom-in-95 duration-200 overflow-hidden">
             <div className="py-2">
               {CATEGORIES.map(category => (
                 <button

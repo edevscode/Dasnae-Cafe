@@ -53,9 +53,9 @@ export default function CustomerCart() {
   const total = subtotal + serviceAndTax;
 
   return (
-    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-28 font-sans">
+    <div className="min-h-screen bg-[#FAF4EB] text-[#4A3C31] pb-28 md:pb-10 md:ml-60 font-sans">
       
-      <main className="px-6 max-w-md mx-auto pt-6">
+      <main className="px-6 md:px-10 max-w-md md:max-w-2xl mx-auto pt-6">
         
         {/* Cart Items */}
         <div className="space-y-8 mb-10">
