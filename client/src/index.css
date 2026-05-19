@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #FCF9F4;
+  --color-brand-brown: #8D6346;
+  --color-brand-brown-dark: #704E35;
+  --color-brand-text: #4A3E38;
+  --color-brand-accent: #FFF2E5;
+  --color-brand-border: #E5DCD3;
+  --color-brand-placeholder: #C8BDB5;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+  body {
+    @apply m-0 p-0 bg-brand-bg text-brand-text;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+}
